@@ -1,0 +1,17 @@
+{
+	"name": "session",
+	"layer": 2,
+	"repoGroup": "server",
+	"description": "Database-agnostic durable session core: reducer, loop, compaction, BlobStore & ArchiveStore",
+	"internalDeps": ["agent", "ai", "schema", "telemetry"],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./session": {
+			"types": "./dist/session/src/index.d.ts",
+			"import": "./dist/session/src/index.js"
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"name": "postgres",
+	"layer": 3,
+	"repoGroup": "server",
+	"description": "PostgreSQL multi-tenant/multi-user session, coordination, archiver, and optional blob store",
+	"internalDeps": ["session", "telemetry", "ai"],
+	"externalDeps": {
+		"pg": "8.23.1"
+	},
+	"devDeps": {
+		"@types/pg": "8.23.1"
+	},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./postgres": {
+			"types": "./dist/postgres/src/index.d.ts",
+			"import": "./dist/postgres/src/index.js"
+		},
+		"./postgres/blob-store": {
+			"types": "./dist/postgres/src/blob-store.d.ts",
+			"import": "./dist/postgres/src/blob-store.js"
+		}
+	}
+}

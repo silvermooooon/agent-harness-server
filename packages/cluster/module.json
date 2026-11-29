@@ -1,0 +1,17 @@
+{
+	"name": "cluster",
+	"layer": 4,
+	"repoGroup": "server",
+	"description": "Clustered multi-worker scheduler host, lease supervisor, approvals, and subagents",
+	"internalDeps": ["session", "postgres", "agent", "ai", "schema", "telemetry"],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./cluster": {
+			"types": "./dist/cluster/src/index.d.ts",
+			"import": "./dist/cluster/src/index.js"
+		}
+	}
+}

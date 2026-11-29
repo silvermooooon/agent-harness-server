@@ -1,0 +1,17 @@
+{
+	"name": "server",
+	"layer": 5,
+	"repoGroup": "server",
+	"description": "Node native HTTP/SSE REST gateway server and Memory/PostgreSQL LiveEventBus",
+	"internalDeps": ["session", "postgres", "cluster", "agent", "ai", "telemetry"],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./server": {
+			"types": "./dist/server/src/index.d.ts",
+			"import": "./dist/server/src/index.js"
+		}
+	}
+}

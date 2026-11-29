@@ -1,0 +1,44 @@
+{
+	"name": "agent-harness-server",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./blob-s3": {
+			"types": "./dist/blob-s3/src/index.d.ts",
+			"import": "./dist/blob-s3/src/index.js"
+		},
+		"./cluster": {
+			"types": "./dist/cluster/src/index.d.ts",
+			"import": "./dist/cluster/src/index.js"
+		},
+		"./postgres": {
+			"types": "./dist/postgres/src/index.d.ts",
+			"import": "./dist/postgres/src/index.js"
+		},
+		"./postgres/blob-store": {
+			"types": "./dist/postgres/src/blob-store.d.ts",
+			"import": "./dist/postgres/src/blob-store.js"
+		},
+		"./server": {
+			"types": "./dist/server/src/index.d.ts",
+			"import": "./dist/server/src/index.js"
+		},
+		"./session": {
+			"types": "./dist/session/src/index.d.ts",
+			"import": "./dist/session/src/index.js"
+		}
+	},
+	"scripts": {
+		"build": "tsc",
+		"clean": "rm -rf dist"
+	},
+	"dependencies": {
+		"pg": "8.23.1"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.19",
+		"@types/pg": "8.23.1",
+		"typescript": "5.9.3"
+	}
+}

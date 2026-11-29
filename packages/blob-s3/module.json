@@ -1,0 +1,17 @@
+{
+	"name": "blob-s3",
+	"layer": 3,
+	"repoGroup": "server",
+	"description": "Zero-dependency AWS SigV4 S3/MinIO BlobStore and cold-archive object store",
+	"internalDeps": ["session", "telemetry"],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./blob-s3": {
+			"types": "./dist/blob-s3/src/index.d.ts",
+			"import": "./dist/blob-s3/src/index.js"
+		}
+	}
+}
